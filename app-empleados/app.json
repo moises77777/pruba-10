@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "EmpleadosApp",
+    "slug": "empleados-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "jsEngine": "hermes",
+    "sdkVersion": "54.0.0",
+    "platforms": ["android", "ios", "web"],
+    "assetBundlePatterns": ["**/*"]
+  }
+}
